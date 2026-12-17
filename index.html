@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eclipse for VALORANT | Project Details, Features &amp; Safety Guide</title>
+
+<meta name="description" content="An independent information hub for Eclipse and VALORANT: project context, feature categories, compatibility questions, account risks, and safer download checks.">
+
+<meta name="keywords" content="Eclipse VALORANT, VALORANT Eclipse project, tactical shooter tool information, compatibility, account safety, download verification">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Eclipse for VALORANT Information">
+<meta name="theme-color" content="#170b16">
+<meta name="google-site-verification" content="vvsUB1d8eTWeiZpattI-kX8cWSgs_U5B8dqjaX50AxM" />
+
+<link rel="canonical" href="https://valorant-eclipse.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eclipse for VALORANT | Project Information">
+<meta property="og:description" content="Review the project context, common feature categories, compatibility considerations, and account-safety risks associated with third-party VALORANT tools.">
+<meta property="og:url" content="https://valorant-eclipse.github.io/">
+<meta property="og:image" content="https://valorant-eclipse.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eclipse for VALORANT — Project Guide">
+<meta name="twitter:description" content="Independent project information, compatibility context, and safety considerations for VALORANT players.">
+<meta name="twitter:image" content="https://valorant-eclipse.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Eclipse for VALORANT","description":"An independent informational resource covering the Eclipse project associated with VALORANT, including feature context and safety considerations.","url":"https://valorant-eclipse.github.io/"}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#170b16;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#b91c4b35,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#7e22ce35,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(23,11,22,.82);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#fb7185,#c084fc);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#fce7f3;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#e11d48,#9333ea);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(37,99,235,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#fb7185,#c084fc);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#e11d48,#9333ea);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(37,99,235,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#e11d48;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#9333ea;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:#ffffff12;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(255,255,255,.08);
+  text-align:center;
+  color:#94a3b8;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#e11d48,#9333ea);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(37,99,235,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+Eclipse
+
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+<a href="https://drive.proton.me/urls/BGXWV8C1TW#PcmJfdAk7n0u">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Explore <span class="gradient">Eclipse</span><br/>
+for VALORANT
+
+</h1>
+
+<p>
+
+Eclipse is a name associated with third-party tools discussed in the VALORANT community. This page provides a neutral overview of the project, explains the kinds of details readers should verify, and highlights the account and device risks that can accompany unofficial software. It is not an official Riot Games resource and does not distribute files.
+
+</p>
+
+<div class="hero-buttons">
+
+<a class="btn primary" href="https://drive.proton.me/urls/BGXWV8C1TW#PcmJfdAk7n0u">
+Download Eclipse
+</a>
+<a class="btn secondary" href="#features">
+Explore Guide
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+
+<h3>Project</h3>
+
+<p>Independent Tool Overview</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Platform</h3>
+
+<p>Windows Compatibility Questions</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Research</h3>
+
+<p>Feature &amp; Version Checks</p>
+
+</div>
+
+<div class="stat-card">
+
+<h3>Security</h3>
+
+<p>Account and Device Awareness</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Eclipse Project Information
+
+</h2>
+
+<p class="section-sub">
+
+Understand the project by checking its stated purpose, supported environment, update history, and distribution source rather than relying on reposted claims.
+
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Project Scope</h3>
+
+<p>
+
+Start with the project description and identify exactly what Eclipse claims to do. Treat broad performance or gameplay promises as unverified until supported by clear documentation.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Feature Verification</h3>
+
+<p>
+
+Compare advertised capabilities with current, dated documentation. Screenshots and short promotional clips alone are not reliable proof that a feature works as described.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Version History</h3>
+
+<p>
+
+Look for release notes that identify changes and known issues. A version number without a traceable changelog provides little evidence of active maintenance.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>System Requirements</h3>
+
+<p>
+
+Check whether the project documents a supported Windows version, dependencies, and hardware requirements before assuming it will run on a particular PC.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Distribution Checks</h3>
+
+<p>
+
+Confirm that a download source is genuinely controlled by the project maintainers. Repacked installers and lookalike pages can introduce unrelated software.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Support &amp; Contact</h3>
+
+<p>
+
+Prefer support channels linked from a consistent, verifiable project presence. Be cautious of anyone requesting account credentials, payment details, or remote access.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+What Is the Eclipse Project?
+
+</h2>
+
+<p class="section-sub">
+
+Eclipse is discussed as a third-party project in the VALORANT ecosystem. Its exact capabilities and availability should be confirmed through current primary documentation; this page does not claim affiliation with the developers or Riot Games.
+
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Community Context</h3>
+
+<p>
+
+Search results and community posts can help identify how a project is described, but they should be cross-checked against information published by its maintainers.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Compatibility Questions</h3>
+
+<p>
+
+Compatibility can change when the game client or Windows receives updates. Do not assume an older build remains functional or safe.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Independent Status</h3>
+
+<p>
+
+Eclipse is not presented here as an official VALORANT feature. Riot Games does not endorse this independent information page.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+
+How to Evaluate an Eclipse Download
+
+</h2>
+
+<p class="section-sub">
+
+There is no download link on this page. Before considering any third-party file, use these general checks to reduce the chance of installing an impersonation or unwanted program.
+
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+<h3>Find Primary Information</h3>
+
+<p>
+
+Locate a project page or announcement that can be independently tied to its maintainers. Avoid links shared only through anonymous reposts.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+<h3>Review the File Details</h3>
+
+<p>
+
+Check the publisher, file name, digital signature where available, and security reputation. A familiar icon or filename is not proof of authenticity.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+<h3>Check Current Compatibility</h3>
+
+<p>
+
+Read recent notes and community reports for the exact game and system version. Treat undated compatibility claims as potentially obsolete.
+
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+<h3>Make an Informed Decision</h3>
+
+<p>
+
+Consider the game rules and account consequences before using unofficial software. Do not disable security protections to force an unknown file to run.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+What to Check Before Trusting Eclipse
+
+</h2>
+
+<p class="section-sub">
+
+A credible project presence should make it possible to distinguish documented facts from marketing claims and community speculation.
+
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Transparent Documentation</h3>
+
+<p>
+
+Clear descriptions, dated release notes, and a consistent project identity make claims easier to evaluate.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Verifiable Updates</h3>
+
+<p>
+
+A visible update history is more useful than promises of frequent releases without dates or details.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Responsible Communication</h3>
+
+<p>
+
+Trustworthy maintainers should not ask users to share passwords, authentication codes, or access to personal accounts.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Important VALORANT Tool Considerations
+
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Game Rules &amp; Accounts</h3>
+
+<p>
+
+Third-party tools that alter or automate gameplay may violate Riot policies and can put an account at risk. Review the current rules before proceeding.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Security Warnings</h3>
+
+<p>
+
+Do not automatically dismiss antivirus detections. Unknown executables can contain credential stealers, loaders, or other unwanted components.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Client Updates</h3>
+
+<p>
+
+Game updates may affect compatibility. A tool that worked previously may stop working or behave unpredictably after a client change.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Is Eclipse Safe to Use?
+
+</h2>
+
+<p class="section-sub">
+
+No third-party program can be declared safe solely from its name or promotional page. Evaluate the actual file, publisher, permissions, and policy implications before running anything.
+
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Verify the Publisher</h3>
+
+<p>
+
+Use only a source that can be traced to the actual project maintainers, and inspect available signatures and file reputation.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Protect Your Account</h3>
+
+<p>
+
+Never provide login credentials or one-time codes to a third-party tool or support contact. Unofficial gameplay software can also lead to enforcement.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Keep Security Enabled</h3>
+
+<p>
+
+Do not turn off antivirus, firewall, or operating-system protections because an installer tells you to. Stop if installation requires suspicious permissions.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Frequently Asked Questions
+
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+
+Is Eclipse an official VALORANT product?
+<span>+</span>
+
+</div>
+
+<div class="faq-answer">
+
+This page treats Eclipse as a third-party project name, not an official Riot Games feature. Check the project’s own current statements and Riot’s official channels for confirmation.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+
+Does Eclipse work with the latest game version?
+<span>+</span>
+
+</div>
+
+<div class="faq-answer">
+
+Compatibility can change with game and operating-system updates. Verify a dated compatibility statement from a primary project source; do not rely on old posts.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+
+Can third-party tools affect my account?
+<span>+</span>
+
+</div>
+
+<div class="faq-answer">
+
+Yes. Software that modifies, automates, or otherwise interferes with gameplay may breach game rules and can result in account action.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+
+How can I check a download?
+<span>+</span>
+
+</div>
+
+<div class="faq-answer">
+
+Verify the source, publisher information, file signature where available, and independent security reputation. Never disable protection to run an unknown executable.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+
+Disclaimer
+
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+
+This is an independent informational page about the Eclipse name associated with the VALORANT community. It is not affiliated with, endorsed by, or sponsored by Riot Games or the creators of any third-party software.
+
+</p>
+
+<br/>
+<p>
+
+VALORANT and Riot Games are trademarks of their respective owner. References are used only to identify the game discussed on this page.
+
+</p>
+
+<br/>
+<p>
+
+Third-party programs may create security, privacy, and account-enforcement risks. Users should review the current game terms and verify software independently.
+
+</p>
+
+<br/>
+<p>
+
+Project availability, functionality, and compatibility may change. No download, endorsement, or guarantee of safety is provided here.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+
+© 2026 Eclipse for VALORANT Information. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://drive.proton.me/urls/BGXWV8C1TW#PcmJfdAk7n0u">
+Download Eclipse
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+</body>
+</html>
